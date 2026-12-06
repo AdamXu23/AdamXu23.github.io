@@ -1,0 +1,89 @@
+:root {
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  color: #1e302a;
+  background: #f7f6f0;
+  font-synthesis: none;
+  line-height: 1.7;
+  --accent: #21634c;
+  --muted: #52625a;
+  --border: #d5ded5;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, figure { margin: 0; }
+button { font: inherit; }
+a { color: inherit; text-underline-offset: .25em; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+section, footer { scroll-margin-top: 2rem; }
+
+.wrap { width: min(1080px, calc(100% - 64px)); margin-inline: auto; }
+.skip-link { position: absolute; top: -5rem; left: 1rem; padding: .5rem 1rem; background: white; }
+.skip-link:focus { top: 1rem; }
+.site-header { border-bottom: 1px solid var(--border); }
+.navigation, .nav-links, .intro-actions, .contact, .profiles { display: flex; align-items: center; gap: 1.5rem; }
+.navigation { justify-content: space-between; min-height: 76px; flex-wrap: wrap; }
+.navigation a, .intro-actions a { text-decoration: none; }
+.nav-links a:hover, .profiles a:hover { color: var(--accent); text-decoration: underline; }
+.wordmark { font-size: 1.3rem; font-weight: 750; }
+.wordmark span { color: var(--accent); }
+.print-button, .intro-actions a { padding: .55rem 1rem; border: 1px solid var(--accent); border-radius: 6px; }
+.print-button { color: var(--accent); background: transparent; cursor: pointer; }
+.print-button:hover, .secondary-link:hover { background: #e6eee5; }
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 245px);
+  align-items: center;
+  gap: clamp(2rem, 8vw, 7rem);
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+}
+.location { color: var(--accent); font-weight: 650; letter-spacing: .12em; }
+h1 { font-size: clamp(2.65rem, 7vw, 5.25rem); letter-spacing: -.045em; line-height: 1.12; margin-block: .55rem .85rem; }
+h1 span { display: block; font-family: Georgia, serif; color: var(--accent); font-weight: 400; }
+.role { font-size: clamp(1rem, 2.6vw, 1.4rem); font-weight: 650; }
+.summary { color: var(--muted); margin-top: .75rem; max-width: 34em; }
+.intro-actions { flex-wrap: wrap; gap: .7rem; margin-top: 1.6rem; }
+.primary-link { background: var(--accent); color: white; }
+.primary-link:hover { background: #174b3a; }
+.secondary-link { color: var(--accent); }
+.portrait { background: #e0e9df; border: 1px solid var(--border); padding: .75rem; border-radius: 10rem 10rem .75rem .75rem; }
+.portrait img { display: block; width: 100%; height: auto; border-radius: inherit; }
+
+.resume-section { border-top: 1px solid var(--border); padding-block: clamp(2rem, 5vw, 3.5rem); }
+h2 { font-size: clamp(1.45rem, 4vw, 2rem); margin-bottom: 1.25rem; }
+h3 { font-size: 1.15rem; line-height: 1.4; }
+.tags, .experience, .profiles { list-style: none; margin: 0; padding: 0; }
+.experience li { display: grid; padding-block: 1.3rem; border-bottom: 1px solid var(--border); }
+.experience li:last-child { border-bottom: 0; }
+.company { color: var(--accent); font-size: .92rem; font-weight: 650; }
+.company { margin-block: .3rem .6rem; }
+
+footer { background: #e6eee5; border-top: 1px solid var(--border); }
+.contact { justify-content: space-between; flex-wrap: wrap; padding-block: 2rem; }
+.contact h2 { margin-bottom: .25rem; font-size: 1.25rem; }
+.profiles { flex-wrap: wrap; gap: .5rem 1.2rem; }
+
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 40px); }
+}
+
+@media (max-width: 560px) {
+  .navigation { gap: .5rem; padding-block: .75rem; }
+  .nav-links { order: 1; width: 100%; gap: 1rem; }
+  .intro { grid-template-columns: 1fr; gap: 1.25rem; }
+  .portrait { grid-row: 1; width: 112px; padding: .35rem; }
+}
+
+@media print {
+  @page { margin: 14mm; }
+  :root, footer, .portrait { background: white; }
+  body { font-size: 10pt; }
+  .wrap { width: 100%; }
+  .site-header, .intro-actions, .skip-link { display: none; }
+  .intro { grid-template-columns: 1fr 90px; padding-block: 0 1rem; }
+  .portrait { grid-area: 1 / 2; width: 90px; }
+  h1 { font-size: 28pt; }
+  .resume-section { padding-block: 1rem; }
+  .experience li { break-inside: avoid; padding-block: .65rem; }
+  .contact { padding-block: .65rem; }
+}
