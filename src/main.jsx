@@ -54,7 +54,7 @@ function App() {
         <section className="resume-section" id="experience" aria-labelledby="experience-title">
           <h2 id="experience-title">工作經歷</h2>
           <ol className="experience">
-            {experience.map(({ title, company, department, period, employment, location, description, tools, project }) => (
+            {experience.map(({ title, company, department, period, employment, location, description, tools, projects, departmentResult }) => (
               <li key={`${company}-${title}`}>
                 <article>
                   <h3>{title}</h3>
@@ -62,12 +62,13 @@ function App() {
                   {department && <p>{department}</p>}
                   <p className="period">{period} · {location}</p>
                   <p className="experience-description">{description}</p>
-                  {project && (
-                    <section aria-label={project.title}>
+                  {projects?.map(project => (
+                    <section key={project.title} aria-label={project.title}>
                       <h4>{project.title}</h4>
                       <p>{project.details}</p>
                     </section>
-                  )}
+                  ))}
+                  {departmentResult && <p>{departmentResult}</p>}
                   {tools && <p className="period">相關工具：{tools}</p>}
                 </article>
               </li>
