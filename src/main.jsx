@@ -111,7 +111,7 @@ function App() {
             <h3>{latestRole.company}</h3>
             <p lang="en">Avex-SG Technology Inc.</p>
             <p className="card-name">{profile.name} <span lang="en">{profile.englishName}</span></p>
-            <p>{latestRole.department} · {businessCard.title}</p>
+            <p>{businessCard.department} · {businessCard.title}</p>
             <p lang="en">Deputy Section Manager · New Product Development Div.</p>
             <dl>
               <dt>公司信箱</dt>

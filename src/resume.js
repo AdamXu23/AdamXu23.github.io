@@ -13,12 +13,12 @@ export const biography = [
 export const experience = [
   {
     company: '靄崴科技股份有限公司',
-    department: '新規事業開發部',
+    department: '新規劃事業開發部',
     title: '專案經理兼系統整合開發副課長',
-    period: '2018 年 7 月至今',
+    period: '公司任期：2018 年 7 月至今',
     employment: '全職',
     location: '台灣臺中市',
-    description: '最初任職現場試作組，改善生產作業、工作流程與產品。之後接手代客開發，轉調新規事業開發部從事研發與系統整合，負責客戶需求訪談、可行性評估、初步架構規劃、物料選型與預算報價。',
+    description: '加入靄崴科技後，先在機電整合部門從事現場試作，改善生產流程與產品，之後接手客製設備開發。約於 2024 年轉調新規劃事業開發部，負責研發與系統整合，工作涵蓋客戶需求訪談、可行性評估、系統架構初步規劃、物料選型與預算報價。',
     tools: 'C#、AutoCAD',
     departmentResult: '部門整體營收連續三年成長，從 1.2 億增至 3.3 億。',
   },
@@ -88,6 +88,7 @@ export const credentials = [
 ]
 
 export const businessCard = {
+  department: '新規事業開發部',
   title: '副課長',
   email: 'avex822@avex-sg.com',
   mobile: { label: '0909-126-476', href: 'tel:+886909126476' },
