@@ -2,7 +2,7 @@ import React from 'react'
 import { createRoot } from 'react-dom/client'
 import portrait from '../Image/Exquisite-ID-Photo/128x160.jpg'
 import contactCard from '../VCF/AdamXuCompany.vcf?url'
-import { experience, profile } from './resume.js'
+import { businessCard, experience, profile, skills } from './resume.js'
 import './styles.css'
 
 const profiles = [
@@ -23,6 +23,7 @@ function App() {
           <a className="wordmark" href="#intro" lang="en">Adam Xu<span>.</span></a>
           <div className="nav-links">
             <a href="#experience">工作經歷</a>
+            <a href="#skills">專業技能</a>
             <a href="#contact">聯絡</a>
           </div>
           <button className="print-button" type="button" onClick={() => window.print()}>
@@ -37,10 +38,11 @@ function App() {
             <p className="location">{profile.location}</p>
             <h1 id="name">{profile.name} <span lang="en">{profile.englishName}</span></h1>
             <p className="role">{latestRole.title}</p>
-            <p className="summary">{latestRole.company} · {latestRole.department}</p>
+            <p className="company">{latestRole.company} · {latestRole.department}</p>
+            <p className="summary">{profile.summary}</p>
             <div className="intro-actions">
               <a className="primary-link" href="mailto:xsz1993@live.com">電子郵件 <span aria-hidden="true">↗</span></a>
-              <a className="secondary-link" href={contactCard} download="AdamXuCompany.vcf">下載名片 <span aria-hidden="true">↓</span></a>
+              <a className="secondary-link" href={contactCard} download="AdamXuCompany.vcf">下載電子名片 <span aria-hidden="true">↓</span></a>
             </div>
           </div>
           <figure className="portrait">
@@ -51,16 +53,51 @@ function App() {
         <section className="resume-section" id="experience" aria-labelledby="experience-title">
           <h2 id="experience-title">工作經歷</h2>
           <ol className="experience">
-            {experience.map(({ title, company, department }) => (
+            {experience.map(({ title, company, department, period }) => (
               <li key={`${company}-${title}`}>
                 <article>
                   <h3>{title}</h3>
                   <p className="company">{company}</p>
-                  <p>{department}</p>
+                  {department && <p>{department}</p>}
+                  {period && <p className="period">{period}</p>}
                 </article>
               </li>
             ))}
           </ol>
+        </section>
+        <section className="resume-section" id="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title">專業技能</h2>
+          <ul className="skills">
+            {skills.map(({ name, details }) => (
+              <li key={name}>
+                <h3>{name}</h3>
+                <p>{details}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="resume-section" aria-labelledby="card-title">
+          <h2 id="card-title">公司名片</h2>
+          <article className="business-card">
+            <h3>{latestRole.company}</h3>
+            <p lang="en">Avex-SG Technology Inc.</p>
+            <p className="card-name">{profile.name} <span lang="en">{profile.englishName}</span></p>
+            <p>{latestRole.department} · {latestRole.title}</p>
+            <p lang="en">Deputy Section Manager · New Product Development Div.</p>
+            <dl>
+              <dt>公司信箱</dt>
+              <dd><a href={`mailto:${businessCard.email}`}>{businessCard.email}</a></dd>
+              <dt>行動電話</dt>
+              <dd><a href={businessCard.mobile.href}>{businessCard.mobile.label}</a></dd>
+              <dt>公司電話</dt>
+              <dd><a href={businessCard.office.href}>{businessCard.office.label}</a></dd>
+              <dt>總部地址</dt>
+              <dd>{businessCard.headquarters}</dd>
+              <dt>公司網站</dt>
+              <dd><a href={businessCard.website}>www.avex-sg.com</a></dd>
+            </dl>
+          </article>
         </section>
       </main>
 
