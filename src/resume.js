@@ -29,9 +29,22 @@ export const experience = [
 ]
 
 export const skills = [
-  { name: '介面與網頁設計', details: '使用者介面、線框圖、HTML、CSS 與響應式版面。' },
-  { name: '前端開發', details: 'JavaScript、DOM 事件、非同步請求、API 串接與單頁應用。' },
-  { name: '後端與資料庫', details: 'Node.js、MongoDB、SQL 與資料庫設計基礎。' },
+  {
+    name: '系統架構規劃',
+    details: '依客戶需求與現場使用條件，規劃系統的初步架構，評估方案在實際環境中的可行性。',
+  },
+  {
+    name: '客戶需求訪談與代客開發',
+    details: '透過與客戶討論使用情境和現場問題，釐清實際要解決的需求，並將需求整理為客製開發的評估依據。',
+  },
+  {
+    name: '物料選型與初步報價',
+    details: '依初步系統架構篩選所需物料與規格，估算方案預算並提出初步報價。',
+  },
+  {
+    name: '現場試作與生產改善',
+    details: '從現場試作與實際生產作業找出改善項目，優化工作流程、作業方式及產品。',
+  },
 ]
 
 export const businessCard = {
