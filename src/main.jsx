@@ -2,7 +2,7 @@ import React from 'react'
 import { createRoot } from 'react-dom/client'
 import portrait from '../Image/Exquisite-ID-Photo/128x160.jpg'
 import contactCard from '../VCF/AdamXuCompany.vcf?url'
-import { businessCard, credentials, experience, profile, skills } from './resume.js'
+import { biography, businessCard, credentials, experience, profile, skills } from './resume.js'
 import './styles.css'
 
 const profiles = [
@@ -22,6 +22,7 @@ function App() {
         <nav className="wrap navigation" aria-label="主要導覽">
           <a className="wordmark" href="#intro" lang="en">Adam Xu<span>.</span></a>
           <div className="nav-links">
+            <a href="#biography">自傳介紹</a>
             <a href="#experience">工作經歷</a>
             <a href="#skills">專業技能</a>
             <a href="#credentials">證照與獲獎</a>
@@ -51,10 +52,15 @@ function App() {
           </figure>
         </section>
 
+        <section className="resume-section biography" id="biography" aria-labelledby="biography-title">
+          <h2 id="biography-title">自傳介紹</h2>
+          {biography.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+        </section>
+
         <section className="resume-section" id="experience" aria-labelledby="experience-title">
           <h2 id="experience-title">工作經歷</h2>
           <ol className="experience">
-            {experience.map(({ title, company, department, period, employment, location, description, tools, projects, departmentResult }) => (
+            {experience.map(({ title, company, department, period, employment, location, description, tools, departmentResult }) => (
               <li key={`${company}-${title}`}>
                 <article>
                   <h3>{title}</h3>
@@ -62,12 +68,6 @@ function App() {
                   {department && <p>{department}</p>}
                   <p className="period">{period} · {location}</p>
                   <p className="experience-description">{description}</p>
-                  {projects?.map(project => (
-                    <section key={project.title} aria-label={project.title}>
-                      <h4>{project.title}</h4>
-                      <p>{project.details}</p>
-                    </section>
-                  ))}
                   {departmentResult && <p>{departmentResult}</p>}
                   {tools && <p className="period">相關工具：{tools}</p>}
                 </article>
