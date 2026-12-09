@@ -54,13 +54,15 @@ function App() {
         <section className="resume-section" id="experience" aria-labelledby="experience-title">
           <h2 id="experience-title">工作經歷</h2>
           <ol className="experience">
-            {experience.map(({ title, company, department, period }) => (
+            {experience.map(({ title, company, department, period, employment, location, description, tools }) => (
               <li key={`${company}-${title}`}>
                 <article>
                   <h3>{title}</h3>
-                  <p className="company">{company}</p>
+                  <p className="company">{[company, employment].filter(Boolean).join(' · ')}</p>
                   {department && <p>{department}</p>}
-                  {period && <p className="period">{period}</p>}
+                  <p className="period">{period} · {location}</p>
+                  <p className="experience-description">{description}</p>
+                  {tools && <p className="period">相關工具：{tools}</p>}
                 </article>
               </li>
             ))}
@@ -102,7 +104,7 @@ function App() {
             <h3>{latestRole.company}</h3>
             <p lang="en">Avex-SG Technology Inc.</p>
             <p className="card-name">{profile.name} <span lang="en">{profile.englishName}</span></p>
-            <p>{latestRole.department} · {latestRole.title}</p>
+            <p>{latestRole.department} · {businessCard.title}</p>
             <p lang="en">Deputy Section Manager · New Product Development Div.</p>
             <dl>
               <dt>公司信箱</dt>

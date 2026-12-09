@@ -88,6 +88,7 @@ footer { background: #e6eee5; border-top: 1px solid var(--border); }
   .contact { padding-block: .65rem; }
 }
 
+.experience-description { margin-block: .45rem; }
 .period, .skills p { color: var(--muted); }
 .skills {
   display: grid;

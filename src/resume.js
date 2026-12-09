@@ -2,29 +2,27 @@ export const profile = {
   name: '徐善昭',
   englishName: 'Adam Xu',
   location: '台灣 · 臺中',
-  summary: '現於靄崴科技新規事業開發部擔任副課長。過去的經歷涵蓋網頁開發、資料庫建置與行銷設計，具備介面設計、線框圖與響應式網頁開發的基礎。',
+  summary: '從生產線建置、產品技術支援與現場試作，逐步轉向客製設備開發及系統整合。現於靄崴科技負責專案與系統整合開發，從釐清客戶需求、評估可行性，到規劃初步架構、選型與估價。',
 }
 
 export const experience = [
   {
     company: '靄崴科技股份有限公司',
     department: '新規事業開發部',
-    title: '副課長',
+    title: '專案經理兼系統整合開發副課長',
+    period: '2018 年 7 月至今',
+    employment: '全職',
+    location: '台灣臺中市',
+    description: '最初任職現場試作組，改善生產作業、工作流程與產品。之後接手代客開發，轉調新規事業開發部從事研發與系統整合，負責客戶需求訪談、可行性評估、初步架構規劃、物料選型與預算報價。',
+    tools: 'C#、AutoCAD',
   },
   {
-    company: 'Alpha Camp',
-    title: '行銷設計',
-    period: '2019 年 7 月起',
-  },
-  {
-    company: 'Alpha Camp',
-    title: '資料庫建置',
-    period: '2018 年 7 月 – 2019 年 7 月',
-  },
-  {
-    company: 'Alpha Camp',
-    title: '網頁開發',
-    period: '2017 年 7 月 – 2018 年 7 月',
+    company: '中外運敦豪',
+    title: '生產線工程師與產品技術',
+    period: '2014 年 7 月 – 2016 年 7 月',
+    employment: '正職',
+    location: '中國上海市 · 現場',
+    description: '負責建立工廠生產線、處理產品相關技術問題，並參與客製化設備開發。',
   },
 ]
 
@@ -84,6 +82,7 @@ export const credentials = [
 ]
 
 export const businessCard = {
+  title: '副課長',
   email: 'avex822@avex-sg.com',
   mobile: { label: '0909-126-476', href: 'tel:+886909126476' },
   office: { label: '+886 4 2350 3000 #776', href: 'tel:+886423503000;ext=776' },
