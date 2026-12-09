@@ -7,7 +7,7 @@ import './styles.css'
 
 const profiles = [
   ['LinkedIn', 'https://www.linkedin.com/in/%E5%96%84%E6%98%AD-%E5%BE%90-a18098141/'],
-  ['Instagram', 'https://www.instagram.com/xu.adam/'],
+  ['Instagram', 'https://www.instagram.com/xu.adam23/'],
   ['Facebook', 'https://www.facebook.com/adam.xu.1297/'],
   ['LINE', 'https://line.me/ti/p/qb5_56YMAw'],
 ]
