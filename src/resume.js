@@ -47,6 +47,42 @@ export const skills = [
   },
 ]
 
+export const credentials = [
+  {
+    category: '工程與技術證照',
+    entries: [
+      { title: 'AutoCAD Professional', details: 'Autodesk · 2013 年 1 月取得' },
+      { title: 'AutoCAD Associate', details: 'Autodesk · 2013 年 1 月取得' },
+      { title: 'CAD 中級', details: '全國 CAD 應用培訓網絡工程設計中心 · 2012 年 6 月取得' },
+      { title: '維修電工（中級／四級）', details: '2013 年 11 月取得' },
+      { title: '特種作業操作證（電工）', details: '2013 年 7 月初領 · 證載有效期限至 2019 年 7 月' },
+    ],
+  },
+  {
+    category: '競賽獲獎',
+    entries: [
+      {
+        title: '上海市「星光計畫」第五屆中等職業學校職業技能大賽',
+        details: '機電一體化設備安裝調試項目 · 專業類全能三等獎 · 2013 年 10 月獲頒校級榮譽證書',
+        description: '兩人分工進行設備組裝與程式調試，並共同排查人機介面與 PLC 的連線問題。',
+      },
+    ],
+  },
+  {
+    category: '進修與其他證照',
+    entries: [
+      {
+        title: '專案管理基礎（Fundamental Project Management）',
+        details: '大人學／Fast Track Project Management Services · 2025 年 1 月 7 日結訓 · 7 PDUs',
+      },
+      {
+        title: '體適能健身 C 級指導員',
+        details: '中華民國健身運動協會 · 完成 16 小時課程並通過學、術科考核 · 證載有效期限至 2026 年 6 月 30 日',
+      },
+    ],
+  },
+]
+
 export const businessCard = {
   email: 'avex822@avex-sg.com',
   mobile: { label: '0909-126-476', href: 'tel:+886909126476' },

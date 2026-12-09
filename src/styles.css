@@ -69,7 +69,7 @@ footer { background: #e6eee5; border-top: 1px solid var(--border); }
 
 @media (max-width: 560px) {
   .navigation { gap: .5rem; padding-block: .75rem; }
-  .nav-links { order: 1; width: 100%; gap: 1rem; }
+  .nav-links { order: 1; width: 100%; flex-wrap: wrap; gap: .5rem 1rem; }
   .intro { grid-template-columns: 1fr; gap: 1.25rem; }
   .portrait { grid-row: 1; width: 112px; padding: .35rem; }
 }
@@ -120,4 +120,15 @@ footer { background: #e6eee5; border-top: 1px solid var(--border); }
 
 @media print {
   .business-card, .skills li { break-inside: avoid; }
+}
+
+.credential-group + .credential-group { margin-top: 1.5rem; }
+.credentials { list-style: none; margin: .65rem 0 0; padding: 0; }
+.credentials li { padding-block: .65rem; border-top: 1px solid var(--border); }
+.credentials h4 { margin: 0; }
+.credentials p { color: var(--muted); }
+
+@media print {
+  .credential-group h3 { break-after: avoid; }
+  .credentials li { break-inside: avoid; }
 }

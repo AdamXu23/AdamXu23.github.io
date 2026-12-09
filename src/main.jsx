@@ -2,7 +2,7 @@ import React from 'react'
 import { createRoot } from 'react-dom/client'
 import portrait from '../Image/Exquisite-ID-Photo/128x160.jpg'
 import contactCard from '../VCF/AdamXuCompany.vcf?url'
-import { businessCard, experience, profile, skills } from './resume.js'
+import { businessCard, credentials, experience, profile, skills } from './resume.js'
 import './styles.css'
 
 const profiles = [
@@ -24,6 +24,7 @@ function App() {
           <div className="nav-links">
             <a href="#experience">工作經歷</a>
             <a href="#skills">專業技能</a>
+            <a href="#credentials">證照與獲獎</a>
             <a href="#contact">聯絡</a>
           </div>
           <button className="print-button" type="button" onClick={() => window.print()}>
@@ -75,6 +76,24 @@ function App() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="resume-section" id="credentials" aria-labelledby="credentials-title">
+          <h2 id="credentials-title">證照與獲獎</h2>
+          {credentials.map(({ category, entries }) => (
+            <div className="credential-group" key={category}>
+              <h3>{category}</h3>
+              <ul className="credentials">
+                {entries.map(({ title, details, description }) => (
+                  <li key={title}>
+                    <h4>{title}</h4>
+                    <p>{details}</p>
+                    {description && <p>{description}</p>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </section>
 
         <section className="resume-section" aria-labelledby="card-title">
