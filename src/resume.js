@@ -20,7 +20,6 @@ export const experience = [
     location: '台灣臺中市',
     description: '負責客製設備研發與系統整合。與客戶釐清需求、評估可行性，規劃初步系統架構，並完成物料選型與預算報價。',
     tools: 'C#、AutoCAD',
-    departmentResult: '部門整體營收連續三年成長，從 1.2 億增至 3.3 億。',
   },
   {
     company: '靄崴科技股份有限公司',
