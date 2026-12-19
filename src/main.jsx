@@ -81,6 +81,9 @@ function App() {
             <button className="print-button" type="button" onClick={() => window.print()}>
               {english ? 'Print' : '列印履歷'}
             </button>
+            <a className="pdf-link" href={english ? '/Adam-Xu-Resume-EN.pdf' : '/Adam-Xu-Resume-ZH.pdf'} download>
+              {english ? 'Download PDF' : '下載 PDF'}
+            </a>
           </div>
         </nav>
       </header>

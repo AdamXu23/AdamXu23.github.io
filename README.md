@@ -21,3 +21,12 @@ pnpm preview
 ```
 
 建置結果位於 `dist/`。部署到 GitHub Pages 時，將此目錄作為網站成品發佈。
+
+## 更新中英文 PDF
+
+修改履歷或列印版面後，請在已安裝 Python Playwright、Chromium 與 Noto Sans CJK TC 的環境執行以下指令，並一起提交更新的 `public/*.pdf`。一般建置會直接複製這兩份檔案。
+
+```sh
+pnpm build
+python3 scripts/pdf.py
+```
