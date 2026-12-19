@@ -204,6 +204,12 @@ footer { background: #e6eee5; border-top: 1px solid var(--border); }
 }
 
 .preferences .pdf-link { background: var(--accent); color: #fff; border-color: var(--accent); }
+@media (width > 560px) {
+  .preferences .pdf-link.mobile { display: none; }
+}
+@media (width <= 560px) {
+  .preferences .pdf-link.desktop { display: none; }
+}
 .preferences .pdf-link:hover { background: #174b3a; }
 @media screen {
   [data-theme="dark"] .pdf-link { color: #11271c; }

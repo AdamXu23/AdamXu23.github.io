@@ -40,6 +40,7 @@ function App() {
   const [theme, setTheme] = usePreference('resume-theme', prefersDark ? 'dark' : 'light')
   const english = language === 'en'
   const dark = theme === 'dark'
+  const pdfName = `/Adam-Xu-Resume-${english ? 'EN' : 'ZH'}${dark ? '-Dark' : ''}`
   const { about, businessCard, credentials, experience, profile, projects, skills } = english ? en : zh
   const labels = {
     biography: english ? 'About' : '自傳介紹',
@@ -81,9 +82,12 @@ function App() {
             <button className="print-button" type="button" onClick={() => window.print()}>
               {english ? 'Print' : '列印履歷'}
             </button>
-            <a className="pdf-link" href={english ? '/Adam-Xu-Resume-EN.pdf' : '/Adam-Xu-Resume-ZH.pdf'} download>
-              {english ? 'Download PDF' : '下載 PDF'}
-            </a>
+            {['', '-Mobile'].map(layout => (
+              <a key={layout} className={layout ? 'pdf-link mobile' : 'pdf-link desktop'}
+                href={`${pdfName}${layout}.pdf`} download>
+                {english ? 'Download PDF' : '下載 PDF'}
+              </a>
+            ))}
           </div>
         </nav>
       </header>
