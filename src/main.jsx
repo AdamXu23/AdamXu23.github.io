@@ -154,9 +154,12 @@ function App() {
             <div className="credential-group" key={category}>
               <h3>{category}</h3>
               <ul className="credentials">
-                {entries.map(({ title, details, description }) => (
+                {entries.map(({ title, scope, details, description }) => (
                   <li key={title}>
-                    <h4>{title}</h4>
+                    <div className="credential-heading">
+                      <h4>{title}</h4>
+                      <span className="credential-scope">{scope}</span>
+                    </div>
                     <p>{details}</p>
                     {description && <p>{description}</p>}
                   </li>

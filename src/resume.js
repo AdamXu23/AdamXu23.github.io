@@ -89,20 +89,20 @@ export const credentials = [
   {
     category: '工程與技術證照',
     entries: [
-      { title: '工業配線乙級技術士', details: '2018 年 7 月 19 日生效' },
-      { title: '數位電子乙級技術士', details: '2018 年 6 月 9 日生效' },
-      { title: 'AutoCAD Professional', details: 'Autodesk · 2013 年 1 月取得' },
-      { title: 'AutoCAD Associate', details: 'Autodesk · 2013 年 1 月取得' },
-      { title: 'CAD 中級', details: '全國 CAD 應用培訓網絡工程設計中心 · 2012 年 6 月取得' },
-      { title: '維修電工（中級／四級）', details: '2013 年 11 月取得' },
-      { title: '特種作業操作證（電工）', details: '2013 年 7 月初領 · 證載有效期限至 2019 年 7 月' },
+      { title: '工業配線乙級技術士', scope: '臺灣 · 國家技術士證', details: '2018 年 7 月 19 日生效' },
+      { title: '數位電子乙級技術士', scope: '臺灣 · 國家技術士證', details: '2018 年 6 月 9 日生效' },
+      { title: 'AutoCAD Professional', scope: '國際 · Autodesk 認證', details: 'Autodesk · 2013 年 1 月取得' },
+      { title: 'AutoCAD Associate', scope: '國際 · Autodesk 認證', details: 'Autodesk · 2013 年 1 月取得' },
+      { title: 'CAD 中級', scope: '中國大陸 · 培訓證書', details: '全國 CAD 應用培訓網絡工程設計中心 · 2012 年 6 月取得' },
+      { title: '維修電工（中級／四級）', scope: '中國大陸 · 職業資格', details: '2013 年 11 月取得' },
+      { title: '特種作業操作證（電工）', scope: '中國大陸 · 作業許可', details: '2013 年 7 月初領 · 證載有效期限至 2019 年 7 月' },
     ],
   },
   {
     category: '競賽獲獎',
     entries: [
       {
-        title: '上海市「星光計畫」第五屆中等職業學校職業技能大賽',
+        title: '上海市「星光計畫」第五屆中等職業學校職業技能大賽', scope: '中國大陸 · 上海',
         details: '機電一體化設備安裝調試項目 · 專業類全能三等獎 · 2013 年 10 月獲頒校級榮譽證書',
         description: '兩人分工進行設備組裝與程式調試，並共同排查人機介面與 PLC 的連線問題。',
       },
@@ -112,11 +112,11 @@ export const credentials = [
     category: '進修與其他證照',
     entries: [
       {
-        title: '專案管理基礎（Fundamental Project Management）',
+        title: '專案管理基礎（Fundamental Project Management）', scope: '臺灣 · 課程結訓',
         details: '大人學／Fast Track Project Management Services · 2025 年 1 月 7 日結訓 · 7 PDUs',
       },
       {
-        title: '體適能健身 C 級指導員',
+        title: '體適能健身 C 級指導員', scope: '臺灣 · 協會認證',
         details: '中華民國健身運動協會 · 完成 16 小時課程並通過學、術科考核 · 證載有效期限至 2026 年 6 月 30 日',
       },
     ],

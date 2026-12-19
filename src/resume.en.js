@@ -76,19 +76,19 @@ export const credentials = [
   {
     category: 'Engineering qualifications',
     entries: [
-      { title: 'Class B Technician in Industrial Wiring', details: 'Effective July 19, 2018' },
-      { title: 'Class B Technician in Digital Electronics', details: 'Effective June 9, 2018' },
-      { title: 'AutoCAD Professional', details: 'Autodesk · Jan 2013' },
-      { title: 'AutoCAD Associate', details: 'Autodesk · Jan 2013' },
-      { title: 'Intermediate CAD', details: 'National CAD Application Training Network Engineering Design Center · Jun 2012' },
-      { title: 'Maintenance Electrician (Intermediate, Level 4)', details: 'Nov 2013' },
-      { title: 'Special Operations Certificate (Electrical Work)', details: 'Issued Jul 2013 · Valid through Jul 2019' },
+      { title: 'Class B Technician in Industrial Wiring', scope: 'Taiwan · National certificate', details: 'Effective July 19, 2018' },
+      { title: 'Class B Technician in Digital Electronics', scope: 'Taiwan · National certificate', details: 'Effective June 9, 2018' },
+      { title: 'AutoCAD Professional', scope: 'International · Autodesk', details: 'Autodesk · Jan 2013' },
+      { title: 'AutoCAD Associate', scope: 'International · Autodesk', details: 'Autodesk · Jan 2013' },
+      { title: 'Intermediate CAD', scope: 'Mainland China · Training', details: 'National CAD Application Training Network Engineering Design Center · Jun 2012' },
+      { title: 'Maintenance Electrician (Intermediate, Level 4)', scope: 'Mainland China · Vocational qualification', details: 'Nov 2013' },
+      { title: 'Special Operations Certificate (Electrical Work)', scope: 'Mainland China · Work permit', details: 'Issued Jul 2013 · Valid through Jul 2019' },
     ],
   },
   {
     category: 'Competition award',
     entries: [{
-      title: '5th Shanghai Starlight Vocational Skills Competition',
+      title: '5th Shanghai Starlight Vocational Skills Competition', scope: 'Mainland China · Shanghai',
       details: 'Third prize, all-around mechatronics equipment installation and commissioning · School certificate of merit, Oct 2013',
       description: 'Worked in a two-person team to assemble equipment, debug control software and troubleshoot communication between the HMI and PLC.',
     }],
@@ -96,8 +96,8 @@ export const credentials = [
   {
     category: 'Training and other credentials',
     entries: [
-      { title: 'Fundamental Project Management', details: 'DarenCademy / Fast Track Project Management Services · Completed Jan 7, 2025 · 7 PDUs' },
-      { title: 'Level C Fitness Instructor', details: 'Health & Exercise Association R.O.C. · Completed 16 hours of training and passed written and practical exams · Valid through Jun 30, 2026' },
+      { title: 'Fundamental Project Management', scope: 'Taiwan · Course completion', details: 'DarenCademy / Fast Track Project Management Services · Completed Jan 7, 2025 · 7 PDUs' },
+      { title: 'Level C Fitness Instructor', scope: 'Taiwan · Association credential', details: 'Health & Exercise Association R.O.C. · Completed 16 hours of training and passed written and practical exams · Valid through Jun 30, 2026' },
     ],
   },
 ]
