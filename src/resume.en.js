@@ -4,11 +4,32 @@ export const profile = {
   name: 'Adam Xu',
   secondaryName: '徐善昭',
   location: 'Taichung, Taiwan',
-  summary: 'I manage custom equipment and systems integration projects at Avex-SG Technology. My work spans customer interviews, feasibility studies, control system design, component selection and preliminary cost estimates.',
+  headline: 'R&D Engineer | Industrial Automation & Semiconductor Equipment | Software Architecture | C#/.NET | PLC | SECS/GEM | Industrial IoT',
 }
 
-export const biography = [
-  'I started out building production lines and troubleshooting product issues at DHL in Shanghai. In July 2018, I joined the mechatronics team at Avex-SG Technology in Taichung, where I worked on prototypes and production improvements before taking on custom equipment projects.',
+export const about = {
+  introduction: 'I am an R&D engineer with experience in industrial automation, semiconductor equipment, software development, and system integration.',
+  focus: 'My expertise bridges industrial control systems and modern software engineering, with a focus on developing reliable, scalable, and maintainable equipment control solutions.',
+  heading: 'Core areas of expertise:',
+  expertise: [
+    'Industrial Automation & Control Systems',
+    'Semiconductor Equipment Integration',
+    'PLC Programming (IEC 61131-3)',
+    'PC-Based Control Systems',
+    'C# / .NET Software Development',
+    'Software Architecture & System Design',
+    'SECS/GEM & SEMI Standards',
+    'Motion Control & EtherCAT',
+    'Industrial Communication Protocols',
+    'ASP.NET Core, REST APIs & SignalR',
+    'Industrial IoT & Data Acquisition',
+    'Engineering Team Leadership',
+  ],
+  approach: 'I work across hardware, control systems, and software to transform complex engineering requirements into practical industrial solutions.',
+  learning: 'I am continuously exploring emerging technologies, software engineering practices, system architecture, and engineering leadership to improve the reliability, efficiency, and scalability of industrial systems.',
+}
+
+export const projects = [
   'When an existing customer ran into a technical problem with a new machine, our team worked with them to define a solution. I independently developed all the PLC software in three months, including sensor communication, automated control sequences and the interface to the host computer. The machine was subsequently delivered to a semiconductor plant in Japan.',
   'I also helped the same customer upgrade a product already in volume production. As requirements changed during testing, I proposed and implemented revisions quickly. The changes improved system stability and strengthened the customer’s trust in our team. Production volumes grew steadily.',
 ]

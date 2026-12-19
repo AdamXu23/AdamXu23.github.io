@@ -40,7 +40,7 @@ function App() {
   const [theme, setTheme] = usePreference('resume-theme', prefersDark ? 'dark' : 'light')
   const english = language === 'en'
   const dark = theme === 'dark'
-  const { biography, businessCard, credentials, experience, profile, skills } = english ? en : zh
+  const { about, businessCard, credentials, experience, profile, projects, skills } = english ? en : zh
   const labels = {
     biography: english ? 'About' : '自傳介紹',
     experience: english ? 'Experience' : '工作經歷',
@@ -53,8 +53,8 @@ function App() {
     document.documentElement.lang = language
     document.documentElement.dataset.theme = theme
     document.title = english ? 'Adam Xu | Résumé' : '徐善昭 Adam Xu｜個人履歷'
-    document.querySelector('meta[name="description"]').content = profile.summary
-  }, [language, theme, english, profile])
+    document.querySelector('meta[name="description"]').content = about.introduction
+  }, [language, theme, english, about])
 
   const latestRole = experience[0]
 
@@ -90,9 +90,8 @@ function App() {
           <div>
             <p className="location">{profile.location}</p>
             <h1 id="name">{profile.name} <span lang={english ? 'zh-Hant' : 'en'}>{profile.secondaryName}</span></h1>
-            <p className="role">{latestRole.title}</p>
+            <p className="role">{profile.headline}</p>
             <p className="company">{latestRole.company} · {latestRole.department}</p>
-            <p className="summary">{profile.summary}</p>
             <div className="intro-actions">
               <a className="primary-link" href="mailto:xsz1993@live.com">{english ? 'Email' : '電子郵件'} <span aria-hidden="true">↗</span></a>
               <a className="secondary-link" href={contactCard} download="AdamXuCompany.vcf">{english ? 'Download vCard' : '下載電子名片'} <span aria-hidden="true">↓</span></a>
@@ -105,7 +104,19 @@ function App() {
 
         <section className="resume-section biography" id="biography" aria-labelledby="biography-title">
           <h2 id="biography-title">{labels.biography}</h2>
-          {biography.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+          <p>{about.introduction}</p>
+          <p>{about.focus}</p>
+          <h3>{about.heading}</h3>
+          <ul className="expertise">
+            {about.expertise.map(item => <li key={item}>{item}</li>)}
+          </ul>
+          <p>{about.approach}</p>
+          <p>{about.learning}</p>
+        </section>
+
+        <section className="resume-section biography" id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">{english ? 'Selected Projects' : '專案經歷'}</h2>
+          {projects.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
         </section>
 
         <section className="resume-section" id="experience" aria-labelledby="experience-title">

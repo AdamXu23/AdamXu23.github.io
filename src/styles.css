@@ -41,7 +41,7 @@ section, footer { scroll-margin-top: 2rem; }
 h1 { font-size: clamp(2.65rem, 7vw, 5.25rem); letter-spacing: -.045em; line-height: 1.12; margin-block: .55rem .85rem; }
 h1 span { display: block; font-family: Georgia, serif; color: var(--accent); font-weight: 400; }
 .role { font-size: clamp(1rem, 2.6vw, 1.4rem); font-weight: 650; }
-.summary { color: var(--muted); margin-top: .75rem; max-width: 34em; }
+.role { text-wrap: balance; overflow-wrap: anywhere; }
 .intro-actions { flex-wrap: wrap; gap: .7rem; margin-top: 1.6rem; }
 .primary-link { background: var(--accent); color: white; }
 .primary-link:hover { background: #174b3a; }
@@ -181,3 +181,8 @@ footer { background: #e6eee5; border-top: 1px solid var(--border); }
   [data-theme="dark"] .primary-link { color: #11271c; }
   [data-theme="dark"] .primary-link:hover { background: #b4edcf; }
 }
+
+.biography h3 { margin-top: 1.25rem; break-after: avoid; }
+.expertise { padding-inline-start: 1.25rem; columns: 2 20rem; column-gap: 2rem; }
+.expertise li { break-inside: avoid; padding-block: .15rem; }
+.expertise li::marker { color: var(--accent); }
