@@ -136,3 +136,48 @@ footer { background: #e6eee5; border-top: 1px solid var(--border); }
 
 .biography p { max-width: 42em; }
 .biography p + p { margin-top: 1em; }
+
+.preferences { display: flex; gap: .45rem; align-items: center; }
+.preferences button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  min-height: 42px;
+  padding: .4rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--accent);
+  font-size: .9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.preferences button:hover { background: #e6eee5; }
+.preferences .print-button { border-color: var(--accent); }
+.nav-links { flex-wrap: wrap; }
+@media (max-width: 1040px) {
+  .navigation { gap: .75rem; padding-block: .85rem; }
+  .nav-links { order: 1; width: 100%; gap: .5rem 1rem; font-size: .92rem; }
+}
+@media (max-width: 440px) {
+  .preferences { gap: .3rem; }
+  .preferences button { padding: .3rem .45rem; font-size: .8rem; }
+  .wordmark { font-size: 1.05rem; }
+  .business-card dl { grid-template-columns: 1fr; gap: 0; }
+  .business-card dd { margin-bottom: .5rem; }
+}
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    color: #edf4ee;
+    background: #121c18;
+    --accent: #90dcb8;
+    --muted: #b7c9be;
+    --border: #3a5246;
+  }
+  [data-theme="dark"] :is(.business-card, footer, .portrait, .skip-link) { background: #1c2c25; }
+  [data-theme="dark"] :is(.preferences button, .secondary-link):hover { background: #294538; }
+  [data-theme="dark"] .primary-link { color: #11271c; }
+  [data-theme="dark"] .primary-link:hover { background: #b4edcf; }
+}
