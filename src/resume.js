@@ -116,6 +116,10 @@ export const credentials = [
         details: '大人學／Fast Track Project Management Services · 2025 年 1 月 7 日結訓 · 7 PDUs',
       },
       {
+        title: 'Sysmac NJ 基礎應用－符合 IEC 61131-3 語法編程', scope: '臺灣 · 課程結訓',
+        details: '台灣歐姆龍股份有限公司（OMRON） · 2018 年 12 月 19 日發證 · 機械控制設計基礎',
+      },
+      {
         title: '體適能健身 C 級指導員', scope: '臺灣 · 協會認證',
         details: '中華民國健身運動協會 · 完成 16 小時課程並通過學、術科考核 · 證載有效期限至 2026 年 6 月 30 日',
       },

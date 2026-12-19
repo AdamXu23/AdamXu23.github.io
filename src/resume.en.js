@@ -97,6 +97,7 @@ export const credentials = [
     category: 'Training and other credentials',
     entries: [
       { title: 'Fundamental Project Management', scope: 'Taiwan · Course completion', details: 'DarenCademy / Fast Track Project Management Services · Completed Jan 7, 2025 · 7 PDUs' },
+      { title: 'Sysmac NJ Fundamentals – IEC 61131-3 Programming', scope: 'Taiwan · Course completion', details: 'OMRON Taiwan · Issued Dec 19, 2018 · Fundamentals of machine control design' },
       { title: 'Level C Fitness Instructor', scope: 'Taiwan · Association credential', details: 'Health & Exercise Association R.O.C. · Completed 16 hours of training and passed written and practical exams · Valid through Jun 30, 2026' },
     ],
   },
