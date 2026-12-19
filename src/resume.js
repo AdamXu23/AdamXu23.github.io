@@ -89,6 +89,8 @@ export const credentials = [
   {
     category: '工程與技術證照',
     entries: [
+      { title: '工業配線乙級技術士', details: '2018 年 7 月 19 日生效' },
+      { title: '數位電子乙級技術士', details: '2018 年 6 月 9 日生效' },
       { title: 'AutoCAD Professional', details: 'Autodesk · 2013 年 1 月取得' },
       { title: 'AutoCAD Associate', details: 'Autodesk · 2013 年 1 月取得' },
       { title: 'CAD 中級', details: '全國 CAD 應用培訓網絡工程設計中心 · 2012 年 6 月取得' },

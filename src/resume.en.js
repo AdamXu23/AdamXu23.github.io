@@ -76,6 +76,8 @@ export const credentials = [
   {
     category: 'Engineering qualifications',
     entries: [
+      { title: 'Class B Technician in Industrial Wiring', details: 'Effective July 19, 2018' },
+      { title: 'Class B Technician in Digital Electronics', details: 'Effective June 9, 2018' },
       { title: 'AutoCAD Professional', details: 'Autodesk · Jan 2013' },
       { title: 'AutoCAD Associate', details: 'Autodesk · Jan 2013' },
       { title: 'Intermediate CAD', details: 'National CAD Application Training Network Engineering Design Center · Jun 2012' },
